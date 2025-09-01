@@ -1,5 +1,4 @@
 # Musical Notes Recognition  
-*by Samuel Pérez Vos*  
 
 ## Introduction  
 Optical Music Recognition (OMR) is the process of automatically reading and interpreting musical notation from printed or handwritten sheet music.  
